@@ -50,7 +50,8 @@ python scripts/train.py --model resnet18 --epochs 10
 ```
 
 **Available Models:**
-*   `resnet18` (Baseline)
+*   `plain_cnn` (Baseline)
+*   `resnet18`
 *   `efficientnet_b0`
 *   `convnext_tiny`
 *   `vit_base`
